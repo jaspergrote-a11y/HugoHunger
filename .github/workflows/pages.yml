@@ -1,0 +1,40 @@
+name: Publish HugoHunger
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build approved public export
+        run: |
+          python3 - <<'PYTHON'
+          import json, shutil
+          from pathlib import Path
+          root = Path.cwd()
+          for name in json.loads(Path('site-files.json').read_text()):
+              source = (root / name).resolve()
+              if not source.is_relative_to(root) or name.startswith(('.', '/')) and name != '.nojekyll':
+                  raise ValueError(f'Invalid public path: {name}')
+              target = root / '_site' / name
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(source, target)
+          PYTHON
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

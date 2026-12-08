@@ -1,0 +1,94 @@
+{
+  "book_title": "HugoHunger",
+  "recipes": [
+    {
+      "id": "900000001",
+      "title": "Perhé – Teigtaschen mit Kartoffel-Quarkfüllung",
+      "category": "savory",
+      "source_name": "Jaspers Kochbuch",
+      "source_url": null,
+      "servings": null,
+      "time": "ca. 5 Min. Garzeit",
+      "ingredients": {
+        "Für den Teig": [
+          "500 g Mehl",
+          "1 Prise Salz",
+          "ca. 200 ml Wasser",
+          "1 Eiweiß"
+        ],
+        "Für die Füllung": [
+          "300 g gekochte Pellkartoffeln",
+          "300 g Schichtkäse (oder anderen trockenen Quark oder Frischkäse, nicht zu mager)",
+          "1 Eigelb",
+          "Salz, Pfeffer, Muskat",
+          "Evtl. etwas Kräutersalz"
+        ],
+        "Zum Garen und Servieren": [
+          "Salzwasser mit einem Schuss Öl",
+          "Zerlassene Butter zum Bepinseln",
+          "Sauerrahm oder geröstete Zwiebeln zum Servieren"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Teig kneten",
+          "body": "Aus Mehl, Wasser etc. einen Teig kneten, evlt. zuerst mit den Knethaken vom Handmixer, dann mit der Hand. Darf nicht zu trocken und nicht zu klebrig sein."
+        },
+        {
+          "title": "Kreise ausstechen",
+          "body": "Auf nicht klebender Unterlage ausrollen und etwa 10cm große Kreise ausstechen. "
+        },
+        {
+          "title": "Füllung vorbereiten",
+          "body": "Die Pellkartoffeln durch eine Kartoffelquetsche drücken und mit den anderen Zutaten durchmischen."
+        },
+        {
+          "title": "Teigtaschen verschließen",
+          "body": "Je ein Teelöffel von der Füllung auf den Taler und diesen dann gut zukleben. Evt. die Ränder vorher mit Wasser befeuchten, damit sie gut kleben, ist ein wenig Übungssache."
+        },
+        {
+          "title": "Wasser vorbereiten",
+          "body": "Salzwasser zum Kochen bringe und einen Schuss Öl hineintun."
+        },
+        {
+          "title": "Teigtaschen hineingeben",
+          "body": "Die Teigtaschen schnell hineingleiten lassen und sofort vorsichtig mit einem Holzlöffel umrühren, damit sie nicht aneinander pappen."
+        },
+        {
+          "title": "Garen und mit Butter bepinseln",
+          "body": "Im Wasser ziehen lassen, muss nicht kochen, nach ca. 5 Min, wenn sie oben schwimmen, mit dem Schaumlöffel hinausheben, kurz abtropfen lassen und gleich mit zerlassener Butter bepinseln, damit sie nicht aneinanderkleben."
+        },
+        {
+          "title": "Servieren",
+          "body": "So servieren oder in der Pfanne goldgelb braten. Mit Sauerrahm oder gerösteten Zwiebeln servieren."
+        }
+      ],
+      "notes": "Im Original auch Berhee, Piroggi oder Pelmeni genannt. Eine Portionszahl ist nicht angegeben.",
+      "illustration": "assets/illustrations/perhe.webp",
+      "generated_pdf": "downloads/perhe.pdf"
+    }
+  ],
+  "products": [],
+  "recipe_fields": [
+    "id",
+    "title",
+    "category",
+    "source_name",
+    "source_url",
+    "servings",
+    "time",
+    "ingredients",
+    "steps",
+    "notes",
+    "illustration",
+    "generated_pdf"
+  ],
+  "product_fields": [
+    "id",
+    "title",
+    "source_name",
+    "source_url",
+    "note",
+    "photo"
+  ]
+}
