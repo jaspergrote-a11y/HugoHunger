@@ -5,3 +5,6 @@
 /* Perhé example */
 
 .hero-image,.card-cover img{object-fit:contain!important;background:#fff}.hero-visual>div{width:100%}.save-button[aria-pressed=true] .heart-icon{fill:currentColor;stroke:currentColor}.detail-actions [data-favorite]{display:inline-flex;align-items:center;gap:8px}.detail-actions [data-favorite][aria-pressed=true]{color:#a52c3e;background:white}.recipe-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:650px){.site-nav{flex-wrap:wrap}.site-nav .nav-links{width:100%;justify-content:space-between}.recipe-grid{grid-template-columns:1fr}}@media print{.detail-actions,.breadcrumbs,.jump-links,.detail-bottom,.toast{display:none!important}.detail-heading{padding:10px 0}.detail-heading h1{font-size:30px}.recipe-hero{margin-bottom:20px}.recipe-hero img{max-height:200px}.recipe-provenance{margin-top:20px}}
+
+/* Home: larger recipe illustration. */
+.hero{grid-template-columns:1fr 1.15fr;gap:6%}.hero-visual{max-width:680px}.hero h1{font-size:clamp(52px,6vw,92px)}@media(max-width:1000px){.hero{grid-template-columns:1fr}.hero-visual{justify-self:center;max-width:680px}}
