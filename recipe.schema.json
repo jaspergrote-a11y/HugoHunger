@@ -66,6 +66,395 @@
       "notes": "Im Original auch Berhee, Piroggi oder Pelmeni genannt. Eine Portionszahl ist nicht angegeben.",
       "illustration": "assets/illustrations/perhe.webp",
       "generated_pdf": "downloads/perhe.pdf"
+    },
+    {
+      "id": "900000002",
+      "title": "Quarkpfannkuchen ohne Mehl",
+      "category": "sweet",
+      "source_name": "Rezeptfoto aus der WhatsApp-Gruppe Hugo Hunger",
+      "source_url": null,
+      "servings": "8 Stück",
+      "time": "Zeit nicht angegeben",
+      "ingredients": {
+        "Für den Teig": [
+          "4 Eier (Größe M)",
+          "120 ml Milch",
+          "60 g Quark (20 % Fett)",
+          "2 Päckchen Vanillepuddingpulver",
+          "20 g Zucker",
+          "1 Prise Salz"
+        ],
+        "Für die Pfanne und zum Servieren": [
+          "Sonnenblumenöl zum Ausbacken",
+          "Marmelade, Puderzucker oder frische Beeren nach Wunsch"
+        ]
+      },
+      "illustration": "assets/illustrations/quarkpfannkuchen.webp",
+      "notes": "Der Zucker im Teig kann weggelassen werden. Die Quelle nennt acht Stück, aber keine Zubereitungszeit.",
+      "generated_pdf": "downloads/quarkpfannkuchen.pdf",
+      "steps": [
+        {
+          "title": "Teig verrühren",
+          "body": "4 Eier, 120 ml Milch, 60 g Quark, 2 Päckchen Vanillepuddingpulver, 20 g Zucker und 1 Prise Salz gründlich zu einem glatten Teig verrühren."
+        },
+        {
+          "title": "Pfannkuchen ausbacken",
+          "body": "Eine beschichtete Pfanne dünn mit Sonnenblumenöl ausstreichen. Den Teig portionsweise hineingeben und die Pfannkuchen bei mittlerer Hitze auf beiden Seiten goldbraun ausbacken. Dazu passen Marmelade, Puderzucker oder frische Beeren."
+        }
+      ]
+    },
+    {
+      "id": "900000003",
+      "title": "Der schnellste Apfelkuchen der Welt",
+      "category": "sweet",
+      "source_name": "Martina Meuth und Bernd Neuner-Duttenhofer · WDR",
+      "source_url": "https://www1.wdr.de/verbraucher/rezepte/alle-rezepte/herbstfreuden-apfelkuchen-100.amp",
+      "servings": "Form mit 24–26 cm Durchmesser",
+      "time": "55–60 Min. Backzeit",
+      "ingredients": {
+        "Für den Kuchen": [
+          "5 große Äpfel (ca. 800 g)",
+          "Zitronensaft",
+          "2 Eier",
+          "100 g Zucker",
+          "1 EL Vanillezucker",
+          "100 g flüssige Butter",
+          "1 Prise Salz",
+          "100 g Mehl",
+          "1 gestrichener TL Backpulver",
+          "100 ml Milch"
+        ],
+        "Für die Form und zum Servieren": [
+          "Butter und Mehl für die Form",
+          "Puderzucker zum Bestäuben",
+          "Crème fraîche oder Vanilleeis nach Wunsch"
+        ]
+      },
+      "illustration": "assets/illustrations/apfelkuchen.webp",
+      "notes": "Die Rezeptseite empfiehlt, die Form mit Backpapier auszulegen. Butter und Mehl für die Form stehen zusätzlich in der Zutatenliste.",
+      "generated_pdf": "downloads/apfelkuchen.pdf",
+      "steps": [
+        {
+          "title": "Form und Äpfel vorbereiten",
+          "body": "Eine runde Form mit 24–26 cm Durchmesser mit Backpapier auslegen. 5 große Äpfel (ca. 800 g) schälen, vierteln, entkernen und in dünne Scheiben schneiden. Mit Zitronensaft beträufeln."
+        },
+        {
+          "title": "Teig mischen",
+          "body": "2 Eier, 100 g Zucker, 1 EL Vanillezucker, 100 g flüssige Butter, 1 Prise Salz, 100 g Mehl, 1 gestrichenen TL Backpulver und 100 ml Milch verrühren. Die Apfelscheiben unterheben."
+        },
+        {
+          "title": "Backen",
+          "body": "Die dicke Masse in die Form geben und bei 180 °C Umluft oder 200 °C Ober-/Unterhitze 55–60 Minuten backen, bis der Kuchen goldbraun und durchgebacken ist."
+        },
+        {
+          "title": "Servieren",
+          "body": "Den Kuchen mit Puderzucker bestäuben und lauwarm servieren. Nach Wunsch Crème fraîche oder Vanilleeis dazu reichen."
+        }
+      ]
+    },
+    {
+      "id": "900000004",
+      "title": "Zitronen-Rahm-Wirsing",
+      "category": "savory",
+      "source_name": "essen & trinken",
+      "source_url": "https://www.essen-und-trinken.de/rezepte/drucken/32627-rzpt-zitronen-rahm-wirsing",
+      "servings": "2 Portionen",
+      "time": "35 Min.",
+      "ingredients": {
+        "Für den Wirsing": [
+          "350 g Wirsing",
+          "1 kleine Zwiebel",
+          "1 Knoblauchzehe",
+          "1 unbehandelte Zitrone",
+          "2 EL Zitronensaft",
+          "2 EL Öl",
+          "100 ml Gemüsebrühe",
+          "100 ml Sahne",
+          "1 TL heller Soßenbinder",
+          "Salz und Pfeffer",
+          "Zucker zum Abschmecken"
+        ]
+      },
+      "illustration": "assets/illustrations/zitronen-rahm-wirsing.webp",
+      "notes": "Die Quelle nennt 286 kcal pro Portion und etwa 35 Minuten Arbeitszeit. Zucker wird im Zubereitungstext zum Abschmecken erwähnt.",
+      "generated_pdf": "downloads/zitronen-rahm-wirsing.pdf",
+      "steps": [
+        {
+          "title": "Gemüse vorbereiten",
+          "body": "350 g Wirsing putzen, den Strunk entfernen und die Blätter in etwa 2 cm breite Streifen schneiden. 1 kleine Zwiebel in feine Halbringe schneiden und 1 Knoblauchzehe hacken. Von 1 unbehandelten Zitrone zwei Streifen Schale abziehen und die Zitrone auspressen."
+        },
+        {
+          "title": "Aromaten anschwitzen",
+          "body": "2 EL Öl erhitzen. Zwiebel, Knoblauch und Zitronenschale darin anschwitzen. 350 g Wirsing zugeben und etwa 2 Minuten mitbraten."
+        },
+        {
+          "title": "Wirsing schmoren",
+          "body": "Mit Salz, Pfeffer und etwas Zucker würzen. 2 EL Zitronensaft und 100 ml Gemüsebrühe angießen. Zugedeckt bei kleiner Hitze 15–20 Minuten schmoren, bis der Wirsing weich ist."
+        },
+        {
+          "title": "Rahmsoße vollenden",
+          "body": "100 ml Sahne einrühren und aufkochen. Mit 1 TL hellem Soßenbinder binden und mit Salz, Pfeffer, Zitronensaft und Zucker abschmecken."
+        }
+      ]
+    },
+    {
+      "id": "900000005",
+      "title": "Grünkohl-Pasta",
+      "category": "savory",
+      "source_name": "Tim Mälzer kocht · ARD Das Erste",
+      "source_url": "https://www.daserste.de/unterhaltung/koch-show/tim-maelzer-kocht/rezepte/gruenkohl-pasta-100.html",
+      "servings": "4 Portionen",
+      "time": "30 Min.",
+      "ingredients": {
+        "Für Pasta und Grünkohl": [
+          "500 g geputzter Grünkohl",
+          "400 g kurze Pasta, zum Beispiel Penne",
+          "Salz",
+          "1 rote Chilischote",
+          "2–3 frische Knoblauchzehen",
+          "1 rote Zwiebel",
+          "3 EL Butter, aufgeteilt",
+          "2 EL Rosinen",
+          "300 ml Geflügelbrühe",
+          "Pfeffer und frisch geriebene Muskatnuss",
+          "50 g geriebener Pecorino",
+          "75 g geräucherte Mandeln"
+        ]
+      },
+      "illustration": "assets/illustrations/gruenkohl-pasta.webp",
+      "notes": "Als Varianten nennt die Rezeptseite Gemüsebrühe statt Geflügelbrühe sowie Pinienkerne statt geräucherter Mandeln. Beide Varianten sind optional.",
+      "generated_pdf": "downloads/gruenkohl-pasta.pdf",
+      "steps": [
+        {
+          "title": "Grünkohl blanchieren",
+          "body": "500 g geputzten Grünkohl in reichlich kochendem Wasser etwa 10 Minuten blanchieren. Abgießen, kalt abschrecken und gut abtropfen lassen."
+        },
+        {
+          "title": "Pasta garen",
+          "body": "400 g kurze Pasta in Salzwasser nach Packungsangabe kochen und abgießen."
+        },
+        {
+          "title": "Aromaten anbraten",
+          "body": "1 rote Chilischote in Ringe und 2–3 Knoblauchzehen in Scheiben schneiden. 2 EL Butter in einer großen Pfanne erhitzen und Chili und Knoblauch kurz anschwitzen. 1 rote Zwiebel würfeln und mitbraten."
+        },
+        {
+          "title": "Grünkohl schmoren",
+          "body": "500 g blanchierten Grünkohl grob zupfen und mit 2 EL Rosinen in die Pfanne geben. 300 ml Geflügelbrühe angießen. Mit Salz, Pfeffer und Muskat würzen und bei mittlerer Hitze etwa 5 Minuten köcheln."
+        },
+        {
+          "title": "Käse und Butter einrühren",
+          "body": "1 EL Butter und 50 g geriebenen Pecorino unter den Grünkohl rühren. Die gekochten 400 g Pasta untermischen und abschmecken."
+        },
+        {
+          "title": "Anrichten",
+          "body": "75 g geräucherte Mandeln grob hacken und über die Pasta streuen. Nach Wunsch mit gehobeltem Pecorino servieren."
+        }
+      ]
+    },
+    {
+      "id": "900000006",
+      "title": "Muschelnudeln mit Spinat-Cashew-Füllung",
+      "category": "savory",
+      "source_name": "Zucker&Jagdwurst · Rezept aus der WhatsApp-Gruppe Hugo Hunger",
+      "source_url": "https://www.zuckerjagdwurst.com/de/rezepte/muschelnudeln-mit-spinat-cashew-fuellung/",
+      "servings": "2 Portionen",
+      "time": "40 Min. + 20 Min. Backzeit",
+      "ingredients": {
+        "Für die Muschelnudeln": [
+          "12 Muschelnudeln",
+          "1 Zwiebel",
+          "1 Knoblauchzehe",
+          "150 g Babyspinat",
+          "100 g Cashewkerne, mindestens 30 Min. eingeweicht",
+          "2 EL Wasser",
+          "3 EL Hefeflocken, aufgeteilt",
+          "1 EL Apfelessig",
+          "neutrales Pflanzenöl zum Braten",
+          "Salz, Pfeffer und Muskat"
+        ],
+        "Für die Tomaten-Wodka-Soße": [
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "3 EL Olivenöl",
+          "1 TL getrockneter Oregano",
+          "1 TL Chiliflocken",
+          "5 EL Tomatenmark",
+          "50 ml Wodka",
+          "400 g stückige Tomaten (1 Dose)",
+          "100 ml vegane Sahne",
+          "Salz und Pfeffer"
+        ]
+      },
+      "illustration": "assets/illustrations/muschelnudeln.webp",
+      "notes": "Für die Füllung nennt das Foto 3 EL Hefeflocken insgesamt, davon 2 EL für die Cashewcreme. Der restliche Esslöffel kommt laut Quelle in die Creme nach Geschmack. Als Formalternative eignen sich Cannelloni.",
+      "generated_pdf": "downloads/muschelnudeln-spinat-cashew.pdf",
+      "steps": [
+        {
+          "title": "Füllung vorbereiten",
+          "body": "1 Zwiebel und 1 Knoblauchzehe fein hacken. 150 g Babyspinat ebenfalls fein hacken. In einer Pfanne etwas neutrales Pflanzenöl erhitzen, Zwiebel und Knoblauch glasig anschwitzen. Den Spinat zugeben und etwa 5 Minuten dünsten, bis er zusammenfällt. Mit Salz, Pfeffer und Muskat würzen."
+        },
+        {
+          "title": "Cashewcreme mixen",
+          "body": "100 g mindestens 30 Minuten eingeweichte Cashewkerne mit 2 EL Wasser, 2 EL Hefeflocken und 1 EL Apfelessig zu einer leicht stückigen Creme pürieren. Mit Salz, Pfeffer und Muskat abschmecken und mit dem Spinat vermischen."
+        },
+        {
+          "title": "Nudeln vorkochen",
+          "body": "12 Muschelnudeln in gesalzenem Wasser nach Packungsanleitung vorkochen. Abgießen und beiseitestellen."
+        },
+        {
+          "title": "Tomatensoße kochen",
+          "body": "Für die Soße 1 Zwiebel und 2 Knoblauchzehen hacken. 3 EL Olivenöl bei kleiner Hitze erwärmen und beides mit 1 TL Oregano sowie 1 TL Chiliflocken etwa 5 Minuten anschwitzen. 5 EL Tomatenmark zugeben und weitere 5 Minuten anbraten. 50 ml Wodka einrühren und etwa 5 Minuten einkochen lassen. 400 g stückige Tomaten und 100 ml vegane Sahne einrühren, kräftig mit Salz und Pfeffer würzen."
+        },
+        {
+          "title": "Füllen und backen",
+          "body": "Den Backofen auf 180 °C Umluft vorheizen. Die Tomaten-Wodka-Soße in eine Auflaufform geben. 12 Muschelnudeln mit der Spinat-Cashew-Füllung füllen, in die Soße setzen und 15–20 Minuten backen, bis die Ränder leicht bräunen."
+        }
+      ]
+    },
+    {
+      "id": "900000007",
+      "title": "Melanzane alla parmigiana",
+      "category": "savory",
+      "source_name": "Maria Sprenger · SZ-Magazin",
+      "source_url": "https://www.sueddeutsche.de/magazin/das-rezept/melanzane-alla-parmigiana-auberginen-auflauf-szm.89104",
+      "servings": "4 Portionen",
+      "time": "45 Min. Vorbereitung + 30 Min. Backzeit",
+      "ingredients": {
+        "Für den Auflauf": [
+          "4 Auberginen",
+          "800 g Tomaten aus der Dose",
+          "1 Zwiebel",
+          "2 Knoblauchzehen",
+          "1 EL Zucker",
+          "1 TL Oregano, gehackt oder getrocknet",
+          "Rotwein nach Wunsch",
+          "Olivenöl",
+          "Salz, Pfeffer und Chilipulver",
+          "3–4 Päckchen Mozzarella, auch Büffelmozzarella",
+          "200 g geriebener Parmesan",
+          "frisches Basilikum nach Wunsch"
+        ]
+      },
+      "illustration": "assets/illustrations/melanzane.webp",
+      "notes": "Die Zeitangabe folgt der verlinkten Rezeptseite. Auf dem Gruppenfoto stehen handschriftliche Ofennotizen, deren Bezug nicht eindeutig lesbar ist. Sie wurden daher nicht übernommen.",
+      "generated_pdf": "downloads/melanzane-alla-parmigiana.pdf",
+      "steps": [
+        {
+          "title": "Soße ansetzen und Auberginen salzen",
+          "body": "4 Auberginen längs in dünne Scheiben schneiden, salzen, stapeln und etwa 10 Minuten Wasser ziehen lassen. In der Zwischenzeit 1 Zwiebel und 2 Knoblauchzehen fein hacken und in Olivenöl glasig dünsten. 800 g Dosentomaten, 1 TL Oregano, 1 EL Zucker und etwas Salz zugeben. Sanft köcheln lassen. Nach Wunsch etwas Rotwein oder Brühe angießen. Den Ofen auf 180 °C vorheizen."
+        },
+        {
+          "title": "Auberginen anbraten",
+          "body": "Die Auberginenscheiben trocken tupfen und in heißem Olivenöl pro Seite etwa 2–3 Minuten braten, bis sie weich sind. Auf Küchenpapier abtropfen lassen."
+        },
+        {
+          "title": "Auflauf schichten",
+          "body": "Die Tomatensoße mit Salz, Pfeffer, Chilipulver und etwas Olivenöl abschmecken. 3–4 Päckchen Mozzarella in Scheiben schneiden. Auberginen, Tomatensoße, Mozzarella und 200 g Parmesan abwechselnd in eine Auflaufform schichten. Mit Soße, Mozzarella und Parmesan abschließen und mit etwas Olivenöl beträufeln."
+        },
+        {
+          "title": "Backen und servieren",
+          "body": "Den Auflauf bei 180 °C etwa 30 Minuten backen, bis sich eine goldene Kruste bildet. Nach Wunsch mit frischem Basilikum garnieren."
+        }
+      ]
+    },
+    {
+      "id": "900000008",
+      "title": "Zwetschgencrumble",
+      "category": "sweet",
+      "source_name": "Rezeptfoto aus der WhatsApp-Gruppe Hugo Hunger",
+      "source_url": null,
+      "servings": "kleines Blech oder kleine Form",
+      "time": "ca. 20 Min. Backzeit bei 175 °C",
+      "ingredients": {
+        "Für die Streusel": [
+          "100 g Dinkelmehl",
+          "150 g Cashewkerne",
+          "150 g Haferflocken (glutenfrei, falls gewünscht)",
+          "75 g Dattelmus",
+          "50 g Kokosöl",
+          "2 EL Cashewmus",
+          "Abrieb von ½ Bio-Zitrone",
+          "bei Bedarf etwas Wasser"
+        ],
+        "Für die Fruchtfüllung": [
+          "400 g Zwetschgen",
+          "Saft von ¼ Zitrone",
+          "1 TL Zimt"
+        ]
+      },
+      "illustration": "assets/illustrations/zwetschgencrumble.webp",
+      "notes": "Das Foto erwähnt beim Dattelmus zusätzlich die unklare Angabe „Pur oder Salzig“. Verwendet wird hier nur die eindeutig lesbare Menge von 75 g Dattelmus.",
+      "generated_pdf": "downloads/zwetschgencrumble.pdf",
+      "steps": [
+        {
+          "title": "Streusel kneten",
+          "body": "150 g Cashewkerne und 150 g Haferflocken nach Wunsch im Mixer mahlen. Mit 100 g Dinkelmehl, 75 g Dattelmus, 50 g Kokosöl, 2 EL Cashewmus und dem Abrieb von ½ Bio-Zitrone mit den Händen grob zu Streuseln verkneten. Falls die Mischung zu trocken ist, etwas Wasser ergänzen."
+        },
+        {
+          "title": "Boden und Früchte vorbereiten",
+          "body": "Die Hälfte der Streusel auf ein kleines, mit Backpapier belegtes Blech geben und dünn festdrücken. 400 g Zwetschgen vierteln und mit dem Saft von ¼ Zitrone und 1 TL Zimt vermengen. Auf dem Boden verteilen."
+        },
+        {
+          "title": "Crumble backen",
+          "body": "Die übrigen Streusel über die Zwetschgen bröseln. Bei 175 °C etwa 20 Minuten backen. Noch warm servieren."
+        }
+      ]
+    },
+    {
+      "id": "900000009",
+      "title": "Linsen mit gegrillter Aubergine",
+      "category": "savory",
+      "source_name": "Yotam Ottolenghi · Genussvoll vegetarisch",
+      "source_url": null,
+      "servings": "4 Portionen",
+      "time": "Zeit nicht angegeben",
+      "ingredients": {
+        "Für Aubergine und Linsen": [
+          "2 mittelgroße Auberginen",
+          "200 g kleine dunkle Linsen, etwa Puy- oder Castelluccio-Linsen",
+          "Salz und schwarzer Pfeffer",
+          "2 EL Rotweinessig",
+          "3 kleine Möhren",
+          "2 Stangen Sellerie",
+          "1 Lorbeerblatt",
+          "3 Zweige Thymian",
+          "½ weiße Zwiebel",
+          "3 EL Olivenöl",
+          "12 Kirschtomaten",
+          "3 Prisen Rohrohrzucker",
+          "je 1 EL grob gehackte Petersilie, Koriandergrün und Dill",
+          "2 EL Crème fraîche oder Naturjoghurt"
+        ]
+      },
+      "illustration": "assets/illustrations/linsen-aubergine.webp",
+      "notes": "Die Auberginen können über einer Gasflamme oder im Ofen gegrillt werden. Die Zeiten unterscheiden sich deutlich. Die Ofenvariante ist mit etwa 1 Stunde angegeben.",
+      "generated_pdf": "downloads/linsen-mit-gegrillter-aubergine.pdf",
+      "steps": [
+        {
+          "title": "Auberginen grillen",
+          "body": "Die Auberginen mehrmals mit einem scharfen Messer einstechen. Über offener Gasflamme mit einer Metallzange 12–15 Minuten rösten und dabei wenden. Alternativ auf einem Blech unter dem heißen Backofengrill etwa 1 Stunde rösten, bis sie zusammenfallen und die Schale stellenweise aufplatzt."
+        },
+        {
+          "title": "Linsen kochen",
+          "body": "Währenddessen 200 g dunkle Linsen mit 1 grob zerkleinerten Möhre, ½ Stange Sellerie, 1 Lorbeerblatt, 3 Thymianzweigen und ½ Zwiebel in einen Topf geben. Mit reichlich Wasser bedecken, aufkochen und bei kleiner Hitze etwa 25 Minuten garen. Schaum zwischendurch abschöpfen. Abgießen und Gemüse sowie Kräuter entfernen."
+        },
+        {
+          "title": "Linsen würzen",
+          "body": "Die warmen Linsen mit ½ EL Rotweinessig, 2 EL Olivenöl und reichlich Salz und Pfeffer vermengen und warm halten."
+        },
+        {
+          "title": "Gemüse rösten",
+          "body": "Die übrigen 2 Möhren und 1½ Stangen Sellerie in etwa 1 cm große Würfel schneiden. Mit 12 Kirschtomaten, dem übrigen 1 EL Olivenöl, 3 Prisen Rohrohrzucker und etwas Salz in einer ofenfesten Form mischen. Bei 140 °C etwa 20 Minuten rösten, bis die Möhren gar sind."
+        },
+        {
+          "title": "Auberginenfleisch würzen",
+          "body": "Die Auberginen der Länge nach öffnen, das Fruchtfleisch herauslösen und in einem Sieb mindestens 15 Minuten abtropfen lassen. Mit Salz, Pfeffer und dem übrigen 1½ EL Rotweinessig abschmecken."
+        },
+        {
+          "title": "Anrichten",
+          "body": "Das Ofengemüse und je 1 EL Petersilie, Koriandergrün und Dill unter die warmen Linsen heben und abschmecken. Auf Teller verteilen, etwas Auberginenfleisch mittig daraufgeben und je 2 EL Crème fraîche oder Naturjoghurt ergänzen."
+        }
+      ]
     }
   ],
   "products": [],

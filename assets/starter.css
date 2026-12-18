@@ -8,3 +8,6 @@
 
 /* Home: larger recipe illustration. */
 .hero{grid-template-columns:1fr 1.15fr;gap:6%}.hero-visual{max-width:680px}.hero h1{font-size:clamp(52px,6vw,92px)}@media(max-width:1000px){.hero{grid-template-columns:1fr}.hero-visual{justify-self:center;max-width:680px}}
+
+/* HugoHunger Dezember-Update */
+.hero-image{height:560px}.photo-cover.illustration img{object-fit:cover!important}@media(max-width:1000px){.hero-image{height:500px}}@media(max-width:650px){.hero-image{height:390px}}
