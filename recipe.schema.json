@@ -455,6 +455,55 @@
           "body": "Das Ofengemüse und je 1 EL Petersilie, Koriandergrün und Dill unter die warmen Linsen heben und abschmecken. Auf Teller verteilen, etwas Auberginenfleisch mittig daraufgeben und je 2 EL Crème fraîche oder Naturjoghurt ergänzen."
         }
       ]
+    },
+    {
+      "id": "900000010",
+      "title": "Miso-Butterbohnen mit angekohltem Tenderstem-Brokkoli",
+      "category": "savory",
+      "source_name": "Dale Pinnock · The Medicinal Chef (Instagram)",
+      "source_url": "https://www.instagram.com/p/DhCmKISiVLI/?cnvx=ZWRmYzVsY2J4MzNr",
+      "servings": "2 Portionen",
+      "time": "1 Min. anbraten, 6–8 Min. köcheln. Brokkoli 3–4 Min. parallel.",
+      "ingredients": {
+        "Für die Butterbohnen": [
+          "1 EL Olivenöl",
+          "2 Knoblauchzehen, fein gehackt",
+          "1 TL frischer Ingwer, fein gerieben",
+          "2 Dosen à 400 g Butterbohnen, abgetropft und abgespült",
+          "1½ EL weiße Misopaste",
+          "400 ml Gemüsebrühe"
+        ],
+        "Für den Brokkoli": [
+          "200 g Tenderstem-Brokkoli-Stängel mit Blättern, bei Bedarf längs halbiert",
+          "Etwas Öl zum Anbraten"
+        ],
+        "Zum Abschmecken": [
+          "½ TL Chiliflocken plus etwas extra zum Servieren",
+          "Schwarzer Pfeffer",
+          "Meersalzflocken"
+        ]
+      },
+      "illustration": "assets/illustrations/miso-butterbohnen.jpg",
+      "generated_pdf": "downloads/miso-butterbohnen-mit-brokkoli.pdf",
+      "notes": "Die Brokkoliröschen können laut Quelle separat verwendet oder ebenfalls hinzugegeben werden. Die Stängel bei Bedarf längs halbieren.",
+      "steps": [
+        {
+          "title": "Knoblauch und Ingwer anschwitzen",
+          "body": "1 EL Olivenöl in einer breiten, tiefen Pfanne bei mittlerer Hitze erwärmen. 2 Knoblauchzehen und 1 TL fein geriebenen Ingwer zugeben und etwa 1 Minute anbraten, bis sie duften."
+        },
+        {
+          "title": "Bohnen in Miso-Brühe garen",
+          "body": "1½ EL weiße Misopaste mit einer Kelle von den 400 ml Gemüsebrühe glatt rühren. Mit der übrigen Brühe und 2 Dosen à 400 g Butterbohnen in die Pfanne geben. Sanft aufkochen und 6–8 Minuten köcheln lassen, bis die Bohnen heiß sind und die Brühe glänzt."
+        },
+        {
+          "title": "Brokkoli anrösten",
+          "body": "Während die Bohnen köcheln, eine Grillpfanne oder Pfanne auf hoher Stufe mit etwas Öl erhitzen. 200 g Tenderstem-Brokkoli-Stängel und Blätter darin 3–4 Minuten anrösten und wenden, bis die Stängel gar und die Blätter welk und stellenweise angekohlt sind."
+        },
+        {
+          "title": "Anrichten",
+          "body": "½ TL Chiliflocken in die Bohnen rühren. Die angekohlten Brokkoli-Stängel und Blätter daraufsetzen. Mit schwarzem Pfeffer, einer Prise Meersalzflocken und zusätzlichen Chiliflocken abschmecken."
+        }
+      ]
     }
   ],
   "products": [],
