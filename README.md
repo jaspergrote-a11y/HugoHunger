@@ -1,6 +1,6 @@
 # HugoHunger
 
-Persönliches Rezeptarchiv für Hugo, gestaltet im Stil des Hunger-Kochbuchs. Es enthält aktuell elf veröffentlichte Rezepte. Die Sammlung stammt aus Jaspers Kochbuch und aus der WhatsApp-Gruppe „Hugo Hunger“. Andere WhatsApp-Gruppen gehören zu eigenen Kochbüchern.
+Persönliches Rezeptarchiv für Hugo, gestaltet im Stil des Hunger-Kochbuchs. Es enthält aktuell zwölf veröffentlichte Rezepte. Die Sammlung stammt aus Jaspers Kochbuch und aus der WhatsApp-Gruppe „Hugo Hunger“. Andere WhatsApp-Gruppen gehören zu eigenen Kochbüchern.
 
 Die Website bietet Filter, Suche, Favoriten, Rezeptseiten mit Illustrationen sowie PDFs aus den aufbereiteten Rezeptinhalten. Produktseiten können ergänzt werden, sobald passende Produkte vorliegen.
 

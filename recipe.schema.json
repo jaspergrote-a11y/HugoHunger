@@ -554,6 +554,58 @@
       "notes": "Originaltitel und Rezeptangaben aus dem WhatsApp-Scan übernommen. Das Original-PDF bleibt privat.",
       "illustration": "assets/illustrations/diavolo-pasta-pie.jpg",
       "generated_pdf": "downloads/diavolo-pasta-pie.pdf"
+    },
+    {
+      "id": "900000012",
+      "title": "Heidelbeer-Orangen-Clafoutis",
+      "category": "sweet",
+      "source_name": "WhatsApp-Scan · Hugo Hunger, Rezeptseite 263",
+      "source_url": null,
+      "servings": "4 Personen",
+      "time": "15 Min. Vorbereitung · 35 Min. Backen",
+      "ingredients": {
+        "Für die Heidelbeeren": [
+          "80 g Zucker",
+          "300 g Heidelbeeren",
+          "90 ml Saft einer großen Bio-Orange"
+        ],
+        "Für den Teig": [
+          "Schale einer großen Bio-Orange, fein abgerieben (etwa 1½ TL)",
+          "60 g Mehl, mit ½ TL Backpulver vermischt",
+          "1 kräftige Prise feines Meersalz",
+          "60 g Butter, zerlassen, plus Butter für die Form",
+          "4 Eier",
+          "200 ml Milch"
+        ],
+        "Zum Servieren": [
+          "Crème double"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Ofen vorheizen",
+          "body": "Den Backofen auf 180 °C Umluft vorheizen."
+        },
+        {
+          "title": "Heidelbeeren im Orangensaft garen",
+          "body": "20 g Zucker mit 300 g Heidelbeeren und 90 ml frisch gepresstem Orangensaft in einem kleinen Topf bei mittlerer Hitze etwa 5 Minuten köcheln lassen, bis die Beeren prall sind und aufzuplatzen beginnen. Die Beeren mit einem Schaumlöffel herausnehmen und in einer Schüssel beiseitestellen. Den Saft 2–3 Minuten sirupartig einkochen lassen. Die Hälfte der Beeren einrühren und den Topf vom Herd nehmen."
+        },
+        {
+          "title": "Orangen-Zucker vorbereiten",
+          "body": "Die restlichen 60 g Zucker mit der fein abgeriebenen Schale der Bio-Orange zwischen den Fingerspitzen verreiben. 5 EL davon in einer großen Schüssel mit 60 g Mehl samt ½ TL Backpulver und 1 kräftigen Prise feinem Meersalz vermischen."
+        },
+        {
+          "title": "Teig verrühren",
+          "body": "60 g Butter zerlassen. Die Butter mit 4 Eiern und 200 ml Milch in einem Rührbecher verquirlen. Die Mischung glatt unter die Mehl-Orangen-Zucker-Mischung schlagen."
+        },
+        {
+          "title": "Backen und servieren",
+          "body": "Eine runde Backform (Ø 26 cm) mit Butter einfetten und den Teig hineingießen. Die übrigen Heidelbeeren aus der Schüssel, ohne den Sirup, darauf verteilen. Mit dem restlichen Orangen-Zucker (laut Scan etwa 1 EL) bestreuen und 20–25 Minuten backen, bis der Clafoutis aufgegangen und goldbraun ist. Sofort mit den Heidelbeeren im Sirup und Crème double servieren."
+        }
+      ],
+      "notes": "Originaltitel, Zutaten und Anleitung aus dem WhatsApp-Scan übernommen. Das Original-PDF bleibt privat.",
+      "illustration": "assets/illustrations/heidelbeer-orangen-clafoutis.jpg",
+      "generated_pdf": "downloads/heidelbeer-orangen-clafoutis.pdf"
     }
   ],
   "products": [],
