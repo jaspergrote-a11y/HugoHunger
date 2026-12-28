@@ -504,6 +504,56 @@
           "body": "½ TL Chiliflocken in die Bohnen rühren. Die angekohlten Brokkoli-Stängel und Blätter daraufsetzen. Mit schwarzem Pfeffer, einer Prise Meersalzflocken und zusätzlichen Chiliflocken abschmecken."
         }
       ]
+    },
+    {
+      "id": "900000011",
+      "title": "Diavolo-Pasta-Pie",
+      "category": "savory",
+      "source_name": "WhatsApp-Scan · Hugo Hunger, Rezeptseite 159",
+      "source_url": null,
+      "servings": "4–6 Personen",
+      "time": "15 Min. Vorbereitung · 50 Min. Garzeit",
+      "ingredients": {
+        "Für die Sauce": [
+          "60 ml Olivenöl, plus etwas zum Einfetten",
+          "40 g Butter",
+          "2 Fenchelknollen (etwa 400 g), geputzt und dünn geschnitten",
+          "2 TL Fenchelsamen, leicht zerstoßen",
+          "3 Knoblauchzehen, dünn geschnitten",
+          "1 TL Zucker",
+          "4 EL Rosen-Harissa",
+          "200 g geröstete Paprikaschoten aus dem Glas, abgetropft und in dünne Streifen geschnitten",
+          "100 g entsteinte Kalamata-Oliven",
+          "350 g Passata",
+          "½ TL feines Meersalz, plus etwas zum Salzen des Nudelwassers"
+        ],
+        "Für die Pasta-Pie": [
+          "350 g Zitoni oder Bucatini",
+          "125 g Büffelmozzarella, in mundgerechte Stücke gezupft",
+          "10 g Basilikumblätter"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Form vorbereiten",
+          "body": "Den Backofen auf 200 °C Umluft vorheizen. Den Boden einer Springform (Ø 23 cm) mit Backpapier auslegen und das Papier mit etwas Olivenöl einfetten."
+        },
+        {
+          "title": "Fenchel schmoren und Sauce kochen",
+          "body": "60 ml Olivenöl und 40 g Butter in einer großen, tiefen Pfanne erhitzen. 2 dünn geschnittene Fenchelknollen (etwa 400 g), 2 TL leicht zerstoßene Fenchelsamen und ½ TL feines Meersalz zugeben. Bei mittlerer bis starker Hitze unter gelegentlichem Rühren garen, bis der Fenchel weich ist. 3 dünn geschnittene Knoblauchzehen zugeben und 5 Minuten mitbraten. 1 TL Zucker einrühren und weitere 10 Minuten garen, bis der Fenchel karamellisiert. 4 EL Rosen-Harissa, 200 g geröstete Paprikaschoten in Streifen, 100 g entsteinte Kalamata-Oliven und 350 g Passata zugeben. Etwa 10 Minuten köcheln lassen, bis die Sauce eingedickt, aber noch flüssig ist."
+        },
+        {
+          "title": "Pasta garen und mischen",
+          "body": "Während die Sauce köchelt, reichlich leicht gesalzenes Wasser in einem großen Topf zum Kochen bringen. 350 g Zitoni oder Bucatini etwa 6 Minuten kochen, bis sie sich biegen lassen, aber noch nicht gar sind. Abgießen, abtropfen lassen und unter die Sauce rühren. 125 g Büffelmozzarella und 10 g Basilikumblätter untermischen. Die Mischung in die vorbereitete Springform füllen und mit einem Pfannenwender nach unten drücken."
+        },
+        {
+          "title": "Backen und servieren",
+          "body": "Die Pasta-Pie 25 Minuten backen, bis die Oberfläche dunkel ist. Aus dem Ofen nehmen und mit einer Palette innen am Rand entlangfahren. 5 Minuten ruhen lassen, dann die Form öffnen und die Pie vorsichtig auf einen Teller stürzen. In große Stücke schneiden und servieren."
+        }
+      ],
+      "notes": "Originaltitel und Rezeptangaben aus dem WhatsApp-Scan übernommen. Das Original-PDF bleibt privat.",
+      "illustration": "assets/illustrations/diavolo-pasta-pie.jpg",
+      "generated_pdf": "downloads/diavolo-pasta-pie.pdf"
     }
   ],
   "products": [],
