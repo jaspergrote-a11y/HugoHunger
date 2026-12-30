@@ -606,6 +606,299 @@
       "notes": "Originaltitel, Zutaten und Anleitung aus dem WhatsApp-Scan übernommen. Das Original-PDF bleibt privat.",
       "illustration": "assets/illustrations/heidelbeer-orangen-clafoutis.jpg",
       "generated_pdf": "downloads/heidelbeer-orangen-clafoutis.pdf"
+    },
+    {
+      "title": "Linsen-Moussaka",
+      "category": "savory",
+      "servings": "4 Personen",
+      "time": "Ca. 80 Minuten Garzeit",
+      "source_name": "Die Ernährungs-Docs · WhatsApp-Rezeptdokument",
+      "notes": "Die Zutatenliste nennt zusätzlich getrocknete Tomaten, Lorbeer, Zimt, Nelken und halb gegarte Kartoffeln. Ihre Verwendung und Mengen sind im Dokument nicht erläutert.",
+      "ingredients": {
+        "Für die Linsensoße": [
+          "1 große Zwiebel",
+          "2 Knoblauchzehen",
+          "1 grüne Paprika",
+          "1 EL Olivenöl",
+          "175 g schwarze Linsen",
+          "150 ml Rotwein",
+          "400 g gehackte Dosentomaten",
+          "Salz, schwarzer Pfeffer",
+          "1 EL frischer gehackter Oregano"
+        ],
+        "Für die Schichten": [
+          "2 große Auberginen",
+          "Öl zum Bepinseln"
+        ],
+        "Für die Frischkäsesoße": [
+          "200 ml Kochsahne (15 % Fett)",
+          "1 Ei",
+          "200 g fettarmer Frischkäse",
+          "50 g Parmesan (bis 30 % Fett)",
+          "Salz, Pfeffer, Muskat"
+        ]
+      },
+      "id": "900000013",
+      "illustration": "assets/illustrations/linsen-moussaka.webp",
+      "generated_pdf": "downloads/linsen-moussaka.pdf",
+      "steps": [
+        {
+          "title": "Linsensoße kochen",
+          "body": "Den Ofen auf 220 °C vorheizen. 1 Zwiebel, 2 Knoblauchzehen und 1 grüne Paprika klein schneiden. In 1 EL Olivenöl weich braten. 175 g Linsen, 150 ml Rotwein und 400 g Tomaten zugeben. Aufkochen, mit Salz, Pfeffer und 1 EL Oregano würzen und etwa 30 Minuten köcheln lassen."
+        },
+        {
+          "title": "Auberginen rösten",
+          "body": "2 Auberginen längs in 1 cm dicke Scheiben schneiden, auf Backpapier legen und dünn mit Öl bepinseln. Etwa 20 Minuten rösten und auf Bräunung achten. Den Ofen auf 200 °C reduzieren."
+        },
+        {
+          "title": "Soße und Auflauf",
+          "body": "200 ml Kochsahne, 1 Ei und 200 g Frischkäse verquirlen und mit Salz, Pfeffer und Muskat würzen. Linsensoße und Auberginen in einer Form abwechseln, mit Auberginen abschließen und die Frischkäsesoße darüber gießen. Etwa 30 Minuten backen."
+        },
+        {
+          "title": "Servieren",
+          "body": "50 g Parmesan reiben und über die gebackene Moussaka streuen."
+        }
+      ],
+      "source_url": null
+    },
+    {
+      "title": "Lasagne mit Spargel und Spinat",
+      "category": "savory",
+      "servings": "4–6 Portionen",
+      "time": "Ca. 45 Minuten Backzeit",
+      "source_name": "WhatsApp-Rezeptdokument · Hugo Hunger",
+      "notes": "Bei der Anzahl der Nudelschichten nennt die Vorlage vier bis sechs.",
+      "ingredients": {
+        "Für die Füllung": [
+          "1 Bund Minze",
+          "3 Knoblauchzehen",
+          "750 g Spinat oder 600 g TK-Blattspinat",
+          "750 g weißer Spargel",
+          "600 g Ricotta",
+          "100 g geriebener Parmesan",
+          "Salz, Pfeffer, Muskat"
+        ],
+        "Zum Schichten": [
+          "12 Lasagneblätter",
+          "250 g Mozzarella (2 Stück)",
+          "Olivenöl"
+        ]
+      },
+      "id": "900000014",
+      "illustration": "assets/illustrations/lasagne-mit-spargel-und-spinat.webp",
+      "generated_pdf": "downloads/lasagne-mit-spargel-und-spinat.pdf",
+      "steps": [
+        {
+          "title": "Spinat vorbereiten",
+          "body": "Den Ofen auf 190 °C Umluft vorheizen. Minzblätter abzupfen und 3 Knoblauchzehen hacken. 750 g frischen Spinat mit einem Schuss Olivenöl kurz dünsten, abkühlen lassen, bei Bedarf ausdrücken und schneiden. Mit Salz und Pfeffer würzen. TK-Spinat entsprechend vorbereiten."
+        },
+        {
+          "title": "Füllung vorbereiten",
+          "body": "600 g Ricotta mit der Minze, Salz und Muskat vermischen. 750 g Spargel schälen, die zähen Enden abschneiden und die Stangen längs jeweils in drei Scheiben schneiden. 250 g Mozzarella in Scheiben schneiden."
+        },
+        {
+          "title": "Schichten",
+          "body": "Eine Auflaufform ölen. 12 Lasagneblätter, Ricotta, Spargel, Mozzarella und 100 g Parmesan abwechselnd einschichten. Den vorbereiteten Spinat ebenfalls auf die Füllung verteilen."
+        },
+        {
+          "title": "Backen",
+          "body": "Mit Spargel, Mozzarella und Parmesan abschließen, mit Olivenöl beträufeln und auf der zweituntersten Schiene etwa 45 Minuten goldbraun backen."
+        }
+      ],
+      "source_url": null
+    },
+    {
+      "title": "Poulet à l’estragon",
+      "category": "savory",
+      "servings": "4 Personen",
+      "time": "Mindestens 30 Minuten Garzeit",
+      "source_name": "WhatsApp-Rezeptdokument · Hugo Hunger",
+      "notes": "Die Vorlage nennt veganes Hähnchenfleisch und Geflügelfond. Tomatenpüree steht zweimal mit je 1 TL in der Zutatenliste.",
+      "ingredients": {
+        "Für den Bräter": [
+          "250 g veganes Hähnchenfleisch",
+          "3 EL Olivenöl",
+          "2 EL Butter",
+          "6 Frühlingszwiebeln",
+          "2 Karotten",
+          "3 Knoblauchzehen",
+          "100 ml Estragonessig",
+          "100 ml trockener Weißwein",
+          "100 ml Geflügelfond",
+          "100 ml Rahm",
+          "1 TL Senf"
+        ],
+        "Für das Tomaten-Concassé": [
+          "4 Tomaten",
+          "1 Schalotte",
+          "Butter",
+          "1 TL Tomatenpüree",
+          "½ TL Zucker",
+          "1 Lorbeerblatt",
+          "Etwas Thymian und Petersilie"
+        ],
+        "Zum Fertigstellen": [
+          "1 TL Tomatenpüree"
+        ]
+      },
+      "id": "900000015",
+      "illustration": "assets/illustrations/poulet-a-l-estragon.webp",
+      "generated_pdf": "downloads/poulet-a-l-estragon.pdf",
+      "steps": [
+        {
+          "title": "Anbraten",
+          "body": "250 g veganes Hähnchenfleisch in 3 EL Olivenöl knusprig anbraten."
+        },
+        {
+          "title": "Gemüse garen",
+          "body": "6 Frühlingszwiebeln schälen und 2 Karotten in feine Streifen schneiden. Mit 2 geschälten Knoblauchzehen im geschlossenen Bräter bei kleiner Hitze 15 Minuten garen. Hähnchenstücke, 100 ml Estragonessig und 100 ml Weißwein zugeben und offen weitere 15 Minuten köcheln lassen."
+        },
+        {
+          "title": "Tomaten-Concassé",
+          "body": "4 Tomaten entkernen und schneiden. 1 Schalotte und 1 Knoblauchzehe hacken und in Butter andünsten. Tomaten, 1 TL Tomatenpüree, ½ TL Zucker, 1 Lorbeerblatt, Thymian und Petersilie zugeben und etwas ziehen lassen."
+        },
+        {
+          "title": "Soße reduzieren",
+          "body": "1 TL Tomatenpüree, 1 TL Senf, 100 ml Geflügelfond und 100 ml Rahm in den Bräter geben und bei hoher Hitze etwas reduzieren. Das Tomaten-Concassé unterheben und abschmecken."
+        }
+      ],
+      "source_url": null
+    },
+    {
+      "title": "Kräuterquark nach Martin",
+      "category": "savory",
+      "servings": "4 Personen",
+      "time": "Mindestens 30 Minuten Ziehzeit",
+      "source_name": "Martin · WhatsApp-Rezeptdokument",
+      "notes": "Nach dem Ziehen nochmals abschmecken. Optional 1–2 Prisen gemahlenen Kümmel zufügen.",
+      "ingredients": {
+        "Für den Kräuterquark": [
+          "1 kg Magerquark",
+          "250 g fetter Joghurt oder Schmand",
+          "1 Paprika",
+          "6–10 Radieschen",
+          "½ Salatgurke",
+          "1 Bund Dill",
+          "1 Bund Petersilie",
+          "2 Bund Schnittlauch",
+          "2–3 Frühlingszwiebeln oder 1 rote Zwiebel",
+          "2–3 EL Olivenöl",
+          "Nach Geschmack 1 EL Senföl oder Kürbiskernöl",
+          "Salz, Pfeffer, 1 Prise Cayennepfeffer",
+          "2–3 Prisen Sabitzer Klee oder Bockshornklee"
+        ]
+      },
+      "id": "900000016",
+      "illustration": "assets/illustrations/kraeuterquark-martin.webp",
+      "generated_pdf": "downloads/kraeuterquark-martin.pdf",
+      "steps": [
+        {
+          "title": "Gemüse schneiden",
+          "body": "1 Paprika, 6–10 Radieschen und ½ entkernte Salatgurke fein würfeln. 2–3 Frühlingszwiebeln in Ringe oder 1 rote Zwiebel in feine Würfel schneiden."
+        },
+        {
+          "title": "Kräuter hacken",
+          "body": "Je 1 Bund Dill und Petersilie sowie 2 Bund Schnittlauch fein schneiden."
+        },
+        {
+          "title": "Mischen und ziehen lassen",
+          "body": "1 kg Magerquark und 250 g Joghurt oder Schmand mit Gemüse und Kräutern vermengen. 2–3 EL Olivenöl und optional 1 EL Senföl oder Kürbiskernöl zugeben. Mit Salz, Pfeffer, Cayenne und 2–3 Prisen Sabitzer Klee oder Bockshornklee würzen. Mindestens 30 Minuten ziehen lassen und erneut abschmecken."
+        }
+      ],
+      "source_url": null
+    },
+    {
+      "title": "Spaghetti cacio e pepe mit Schwarzkohl",
+      "category": "savory",
+      "servings": "Nicht angegeben",
+      "time": "Kohl 5 Minuten, Pasta nach Packungsangabe",
+      "source_name": "WhatsApp-Rezeptdokument · Hugo Hunger",
+      "notes": "Nudelwasser portionsweise zugeben. Die Käsecreme abseits der Hitze unterheben und sofort servieren.",
+      "ingredients": {
+        "Für die Pasta": [
+          "600 g Schwarzkohl oder anderer Kohl",
+          "1 Knoblauchzehe",
+          "1 Thymianzweig",
+          "Salz",
+          "2 EL Olivenöl",
+          "500 g dicke Spaghetti mit rauer Oberfläche",
+          "175 g Pecorino Romano",
+          "12 g schwarze Pfefferkörner"
+        ]
+      },
+      "id": "900000017",
+      "illustration": "assets/illustrations/spaghetti-cacio-e-pepe-mit-schwarzkohl.webp",
+      "generated_pdf": "downloads/spaghetti-cacio-e-pepe-mit-schwarzkohl.pdf",
+      "steps": [
+        {
+          "title": "Kohl dünsten",
+          "body": "600 g Schwarzkohl waschen, die dicken Mittelrippen entfernen und die Blätter in Streifen schneiden. 1 Knoblauchzehe in Scheiben schneiden. Mit 1 Thymianzweig, knapp 200 ml Wasser, Salz und 2 EL Olivenöl zugedeckt bei hoher Hitze etwa 5 Minuten dünsten."
+        },
+        {
+          "title": "Pasta und Pfeffer",
+          "body": "500 g Spaghetti in 2 l Wasser mit 10 g Salz etwa 2 Minuten kürzer als angegeben kochen. 175 g Pecorino reiben. 12 g Pfefferkörner grob mörsern und die Hälfte in einer großen Pfanne rösten. Mit knapp 100 ml Nudelwasser ablöschen."
+        },
+        {
+          "title": "Cremig ziehen",
+          "body": "Die tropfnassen Spaghetti in die Pfanne geben. Weitere 100–150 ml Nudelwasser nach und nach zugeben und bei mittlerer Hitze schwenken. Die Hälfte des Pecorino mit knapp 50 ml Nudelwasser glatt rühren, dann den restlichen Käse einarbeiten."
+        },
+        {
+          "title": "Fertigstellen",
+          "body": "Etwa 30 Sekunden vor Ende der Garzeit die Pfanne vom Herd nehmen. Käsecreme unterrühren, bei Bedarf Nudelwasser zugeben, den Kohl untermischen und sofort servieren."
+        }
+      ],
+      "source_url": null
+    },
+    {
+      "title": "Fruchtiger Rotkohlsalat",
+      "category": "savory",
+      "servings": "6 Personen",
+      "time": "Dressing 5–10 Minuten einkochen",
+      "source_name": "WhatsApp-Rezeptdokument · Hugo Hunger",
+      "notes": "Die karamellisierten Macadamianüsse können laut Vorlage weggelassen oder durch geröstete Erdnüsse ersetzt werden.",
+      "ingredients": {
+        "Für den Salat": [
+          "150 g Macadamianusskerne",
+          "10 g Butter",
+          "2 EL Zucker",
+          "½ TL Salz",
+          "½ TL Chiliflocken",
+          "2 zarte Wirsing-Innenblätter",
+          "½ Rotkohl",
+          "1 Mango",
+          "1 Papaya",
+          "1 rote Chilischote",
+          "15 g Minze",
+          "20 g Koriandergrün"
+        ],
+        "Für das Dressing": [
+          "100 ml Limettensaft",
+          "1 Stängel Zitronengras",
+          "3 EL Ahornsirup",
+          "2 EL geröstetes Sesamöl",
+          "1 TL Sojasauce",
+          "2 Prisen Chiliflocken",
+          "4 EL mildes Olivenöl oder Sonnenblumenöl"
+        ]
+      },
+      "id": "900000018",
+      "illustration": "assets/illustrations/fruchtiger-rotkohlsalat.webp",
+      "generated_pdf": "downloads/fruchtiger-rotkohlsalat.pdf",
+      "steps": [
+        {
+          "title": "Dressing einkochen",
+          "body": "100 ml Limettensaft, 1 klein geschnittenen Stängel Zitronengras, 3 EL Ahornsirup, 2 EL Sesamöl, 1 TL Sojasauce und 2 Prisen Chiliflocken 5–10 Minuten sirupartig einkochen. Abkühlen lassen, durchsieben und mit 4 EL Öl verrühren."
+        },
+        {
+          "title": "Nüsse karamellisieren",
+          "body": "150 g Macadamianüsse ohne Fett rösten. 10 g Butter zugeben, dann 2 EL Zucker, ½ TL Salz und ½ TL Chiliflocken einrühren. 1–2 Minuten ständig rühren, auf Backpapier abkühlen lassen und grob hacken."
+        },
+        {
+          "title": "Salat mischen",
+          "body": "2 Wirsingblätter und ½ Rotkohl fein schneiden. 1 Mango, 1 Papaya und 1 entkernte Chilischote in Streifen schneiden. 15 g Minze und 20 g Koriander hacken. Alles mit den Nüssen und dem Dressing vermengen, abschmecken und servieren."
+        }
+      ],
+      "source_url": null
     }
   ],
   "products": [],
