@@ -899,6 +899,296 @@
         }
       ],
       "source_url": null
+    },
+    {
+      "id": "900000019",
+      "title": "Eierlikörtorte",
+      "subtitle": "Niedriger Mandel-Schokoladenboden mit Sahne und Eierlikör",
+      "category": "sweet",
+      "category_label": "Süßes",
+      "source_name": "Rezeptdatei aus der WhatsApp-Gruppe Hugo Hunger (Nachricht 78995)",
+      "source_url": null,
+      "servings": "1 Springform (Größe nicht angegeben)",
+      "time": "25–30 Min. Backzeit + Kühlzeit",
+      "illustration": "assets/illustrations/eierlikoertorte.webp",
+      "ingredients": {
+        "Für den Boden": [
+          "125 g Butter",
+          "80 g Zucker",
+          "5 Eigelb",
+          "1 Päckchen Vanillinzucker",
+          "1 TL Backpulver (laut Quelle nicht zu viel)",
+          "100 g gemahlene Mandeln",
+          "100 g Blockschokolade oder Zartbitterkuvertüre",
+          "1 EL Rum",
+          "1 EL Weinbrand"
+        ],
+        "Für den Belag": [
+          "250 g Schlagsahne",
+          "1 Päckchen Sahnesteif",
+          "1 Päckchen Vanillinzucker",
+          "Eierlikör, Menge nicht angegeben"
+        ]
+      },
+      "notes": "Die Quelle nennt keine Springformgröße und keine Menge für den Eierlikör. Beides bleibt deshalb offen. Das Rezeptbild wurde auf die im Rezept beschriebene schlichte, flache Torte abgestimmt.",
+      "generated_pdf": "downloads/eierlikoertorte.pdf",
+      "steps": [
+        {
+          "title": "Bodenmasse rühren",
+          "body": "125 g Butter und 80 g Zucker cremig rühren. 5 Eigelb nach und nach hinzufügen. 1 Päckchen Vanillinzucker, 1 TL Backpulver, 100 g gemahlene Mandeln, 100 g geschmolzene Blockschokolade oder Zartbitterkuvertüre, 1 EL Rum und 1 EL Weinbrand auf niedriger Stufe einrühren."
+        },
+        {
+          "title": "Boden backen",
+          "body": "Die Masse in einer Springform verteilen und im vorgeheizten Ofen bei 180 °C Ober-/Unterhitze (160 °C Umluft) 25–30 Minuten backen. Vollständig auskühlen lassen und aus der Form lösen."
+        },
+        {
+          "title": "Torte belegen",
+          "body": "250 g Schlagsahne mit 1 Päckchen Sahnesteif und 1 Päckchen Vanillinzucker steif schlagen und auf dem kalten Boden verstreichen. Falls die Sahne noch nicht fest genug ist, laut Quelle zunächst etwa 30 Minuten kühlen. Eierlikör mit einem Teelöffel aufnehmen und mit einem großen Löffel nach Geschmack großzügig auf der Sahne verteilen. Die Torte kühl stellen."
+        }
+      ]
+    },
+    {
+      "id": "900000020",
+      "title": "Mousse au chocolat aus Eiweiß",
+      "subtitle": "Schokoladenmousse als Resteverwertung für das Eiweiß",
+      "category": "sweet",
+      "category_label": "Süßes",
+      "source_name": "Zusatzrezept in der Rezeptdatei aus der WhatsApp-Gruppe Hugo Hunger (Nachricht 78995)",
+      "source_url": null,
+      "servings": "Nicht angegeben",
+      "time": "Etwa 10 Min. Schokolade schmelzen + Kühlzeit",
+      "illustration": "assets/illustrations/mousse-au-chocolat-aus-eiweiss.webp",
+      "ingredients": {
+        "Für die Mousse": [
+          "200 g Ritter Sport Halbbitter-Schokolade",
+          "5–6 Eiweiß",
+          "2 TL Puderzucker"
+        ]
+      },
+      "notes": "Das Zusatzrezept steht in derselben Datei wie die Eierlikörtorte und verwertet die dabei übrig bleibenden Eiweiße. Eine Menge zum Servieren und eine Kühlzeit sind nicht angegeben.",
+      "generated_pdf": "downloads/mousse-au-chocolat-aus-eiweiss.pdf",
+      "steps": [
+        {
+          "title": "Schokolade schmelzen",
+          "body": "200 g Halbbitter-Schokolade im geschlossenen Topf im Wasserbad schmelzen lassen. Die Quelle nennt dafür etwa 10 Minuten."
+        },
+        {
+          "title": "Eiweiß aufschlagen",
+          "body": "5–6 Eiweiß steif schlagen. Wenn der Eischnee halb fest ist, 2 TL Puderzucker hinzufügen und weiterschlagen."
+        },
+        {
+          "title": "Mousse fertigstellen",
+          "body": "Die Schokolade langsam über den Eischnee gießen und vorsichtig unterheben. Kalt stellen."
+        }
+      ]
+    },
+    {
+      "id": "900000021",
+      "title": "Kartoffel-Mangold-Gratin",
+      "subtitle": "Kartoffeln und Mangold in cremiger Senfsoße mit Gruyère",
+      "category": "savory",
+      "category_label": "Herzhaft",
+      "source_name": "Chefkoch · Rezept von heimwerkerkönig",
+      "source_url": "https://www.chefkoch.de/rezepte/drucken/880321193405481/Kartoffel-Mangold-Gratin.html",
+      "servings": "4 Portionen",
+      "time": "Ca. 1 Std. 40 Min. gesamt",
+      "illustration": "assets/illustrations/kartoffel-mangold-gratin.webp",
+      "ingredients": {
+        "Für das Gratin": [
+          "1 kg Kartoffeln",
+          "1 Zwiebel",
+          "40 g Butter",
+          "40 g Mehl",
+          "800 ml Milch",
+          "800 g Mangold",
+          "Zitronensaft",
+          "100 ml Sahne",
+          "2 EL Senf",
+          "100 g Gruyère, gerieben",
+          "Salz und Pfeffer"
+        ]
+      },
+      "notes": "Die Quelle nennt Zitronensaft, Salz und Pfeffer ohne genaue Mengen. Für das Blanchierwasser wird nur etwas Zitronensaft angegeben.",
+      "generated_pdf": "downloads/kartoffel-mangold-gratin.pdf",
+      "steps": [
+        {
+          "title": "Kartoffeln garen",
+          "body": "1 kg Kartoffeln mit Schale in Salzwasser etwa 20 Minuten knapp weich kochen. Abgießen, abkühlen lassen und schälen."
+        },
+        {
+          "title": "Senfsoße kochen",
+          "body": "1 Zwiebel fein hacken und in 40 g Butter kurz andünsten. 40 g Mehl einrühren und anschwitzen. 800 ml Milch nach und nach zugießen und glatt rühren. Die Soße bei schwacher Hitze etwa 30 Minuten köcheln lassen. 100 ml Sahne einrühren und aufkochen. Die Soße durch ein feines Sieb streichen, 2 EL Senf unterrühren und mit Salz und Pfeffer abschmecken."
+        },
+        {
+          "title": "Mangold blanchieren",
+          "body": "800 g Mangold putzen, Stiele und Blätter in feine Streifen schneiden. Salzwasser mit etwas Zitronensaft aufkochen. Mangoldstiele und -blätter 3–4 Minuten blanchieren, abgießen, kalt abschrecken und abtropfen lassen. Mit Salz und Pfeffer würzen."
+        },
+        {
+          "title": "Schichten und backen",
+          "body": "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen. Die Kartoffeln in Scheiben schneiden und würzen. Kartoffeln und Mangold abwechselnd in eine gefettete Gratinform schichten und dabei immer wieder Soße dazwischengeben. Zuletzt 100 g geriebenen Gruyère darüberstreuen und etwa 40 Minuten gratinieren."
+        }
+      ]
+    },
+    {
+      "id": "900000022",
+      "title": "Mangold-Tarte",
+      "subtitle": "Herzhafte Mangold-Käse-Tarte mit Tomatensalat",
+      "category": "savory",
+      "category_label": "Herzhaft",
+      "source_name": "essen & trinken",
+      "source_url": "https://www.essen-und-trinken.de/drucken/rezepte/60829-rzpt-mangold-tarte",
+      "servings": "12 Stücke",
+      "time": "Ca. 50 Min. Vorbereitung + 50–55 Min. Backzeit + 30 Min. Kühlzeit",
+      "illustration": "assets/illustrations/mangold-tarte.webp",
+      "ingredients": {
+        "Für den Teig": [
+          "250 g Mehl",
+          "125 g kalte Butter, gewürfelt",
+          "1 kräftige Prise Salz",
+          "1 Ei (Größe M)"
+        ],
+        "Für die Füllung": [
+          "4 Schalotten",
+          "500 g roter Mangold",
+          "2 EL Olivenöl",
+          "Salz und Pfeffer",
+          "50 g Bergkäse",
+          "250 ml Schlagsahne",
+          "100 ml Milch",
+          "1 Ei (Größe M)",
+          "1 Eigelb (Größe M)",
+          "Muskat",
+          "20 g Pinienkerne",
+          "Backpapier und Hülsenfrüchte zum Blindbacken (Menge nicht angegeben)"
+        ],
+        "Für den Tomatensalat": [
+          "600 g gelbe Kirschtomaten",
+          "1 Knoblauchzehe",
+          "3 Stiele Basilikum",
+          "3 EL Apfelessig",
+          "4 EL Olivenöl",
+          "Salz, Pfeffer und Zucker"
+        ]
+      },
+      "notes": "Die Quelle unterscheidet beim Guss zwischen Ei und Eigelb. Die Menge an Hülsenfrüchten zum Blindbacken sowie Salz, Pfeffer, Muskat und Zucker sind nicht beziffert.",
+      "generated_pdf": "downloads/mangold-tarte.pdf",
+      "steps": [
+        {
+          "title": "Teig kühlen",
+          "body": "250 g Mehl, 125 g kalte Butter, 1 kräftige Prise Salz und 1 Ei (Größe M) mit den Händen zu einem glatten Teig verkneten. In Folie wickeln und 30 Minuten kalt stellen."
+        },
+        {
+          "title": "Mangoldfüllung vorbereiten",
+          "body": "4 Schalotten in dünne Scheiben schneiden. 500 g Mangold putzen, waschen und Blätter von den dicken Stielen trennen. 3 Blätter beiseitelegen, Stiele und übrige Blätter getrennt in Streifen schneiden. 2 EL Olivenöl erhitzen und die Schalotten glasig dünsten. Mangoldstiele zugeben und etwa 5 Minuten garen. Mangoldblätter hinzufügen, zusammenfallen lassen und mit Salz und Pfeffer abschmecken. 50 g Bergkäse fein reiben und mit 250 ml Schlagsahne, 100 ml Milch, 1 Ei, 1 Eigelb und Muskat verrühren. Mit Salz und Pfeffer kräftig würzen."
+        },
+        {
+          "title": "Boden blindbacken",
+          "body": "Den Teig auf leicht bemehlter Fläche rund (etwa 28 cm) ausrollen und in eine Tarteform von 26 cm Durchmesser legen. Rand andrücken und den Boden mehrfach mit einer Gabel einstechen. 20 g Pinienkerne auf dem Boden verteilen und leicht andrücken. Backpapier und Hülsenfrüchte zum Blindbacken auflegen. Im vorgeheizten Ofen bei 220 °C Ober-/Unterhitze (200 °C Umluft) 15 Minuten auf der untersten Schiene backen. Papier und Hülsenfrüchte entfernen und weitere 5 Minuten auf der zweiten Schiene von unten backen. Die Temperatur auf 180 °C Ober-/Unterhitze (160 °C Umluft) reduzieren."
+        },
+        {
+          "title": "Tarte fertig backen",
+          "body": "Mangold in die Form geben und den Sahne-Käse-Guss darübergießen. Auf der zweiten Schiene von unten 30–35 Minuten backen."
+        },
+        {
+          "title": "Salat zubereiten",
+          "body": "600 g gelbe Kirschtomaten halbieren. 1 Knoblauchzehe fein würfeln. 3 Stiele Basilikum und die beiseitegelegten Mangoldblätter in Streifen schneiden. 3 EL Apfelessig, 4 EL Olivenöl, Knoblauch, Salz und Pfeffer verrühren. Tomaten, Mangold und Basilikum zugeben und mit Salz, Pfeffer und Zucker abschmecken. Zur Tarte servieren."
+        }
+      ]
+    },
+    {
+      "id": "900000023",
+      "title": "Quarkwaffeln",
+      "subtitle": "Lockere Waffeln mit Quark",
+      "category": "sweet",
+      "category_label": "Süßes",
+      "source_name": "Chefkoch · Rezeptdatei aus der WhatsApp-Gruppe Hugo Hunger (Nachricht 78998)",
+      "source_url": "http://www.chefkoch.de/rezepte/drucken/1283881233743104/2309481a/1/Quarkwaffeln.html",
+      "servings": "15 Waffeln",
+      "time": "Ca. 10 Min. Arbeitszeit",
+      "illustration": "assets/illustrations/quarkwaffeln.webp",
+      "ingredients": {
+        "Für den Teig": [
+          "125 g Butter oder Margarine",
+          "80 g Zucker",
+          "125 g Quark",
+          "200 g Mehl",
+          "3 Eier",
+          "1 Päckchen Vanillezucker",
+          "½ gestrichener TL Backpulver",
+          "100 ml Milch"
+        ],
+        "Für das Waffeleisen": [
+          "Fett zum Einfetten"
+        ]
+      },
+      "notes": "Die Quelle nennt 15 Waffeln. Butter kann durch Margarine ersetzt werden. Die Backzeit hängt vom Waffeleisen ab und ist nicht angegeben.",
+      "generated_pdf": "downloads/quarkwaffeln.pdf",
+      "steps": [
+        {
+          "title": "Teig rühren",
+          "body": "125 g Butter oder Margarine geschmeidig rühren. 80 g Zucker, 1 Päckchen Vanillezucker, 3 Eier und 125 g Quark nach und nach einrühren. 200 g Mehl mit ½ gestrichenem TL Backpulver mischen und zum Teig geben. 100 ml Milch unterrühren und alles etwa 1 Minute gut verrühren."
+        },
+        {
+          "title": "Waffeln backen",
+          "body": "Das Waffeleisen einfetten. Den Teig portionsweise hineingeben und die Waffeln goldgelb ausbacken. Die Quelle nennt etwa 10 Minuten Arbeitszeit, aber keine einzelne Backzeit pro Waffel."
+        }
+      ]
+    },
+    {
+      "id": "900000024",
+      "title": "Grünkohlrisotto",
+      "subtitle": "Cremiges Risotto mit Grünkohl und Walnüssen",
+      "category": "savory",
+      "category_label": "Herzhaft",
+      "source_name": "kochbar · Rezept von Claton (06.01.2020)",
+      "source_url": "https://www.kochbar.de/rezept/541825/Gruenkohlrisotto.html",
+      "servings": "4 Portionen",
+      "time": "1 Std. 10 Min.",
+      "illustration": "assets/illustrations/gruenkohlrisotto.webp",
+      "ingredients": {
+        "Für das Risotto": [
+          "600 g frischer Grünkohl",
+          "300 g Risotto-Reis",
+          "1 Zwiebel",
+          "3 Knoblauchzehen",
+          "100 g geriebener Parmesan",
+          "2 EL Butter",
+          "3 EL Olivenöl",
+          "50 g Walnusskerne",
+          "800 ml Gemüsebrühe",
+          "150 ml Weißwein",
+          "Salz und Pfeffer"
+        ]
+      },
+      "notes": "Die Quelle nennt 800 ml Gemüsebrühe, deren genaue Aufnahme vom Reis abhängt. Sie empfiehlt die Brühe heiß zu halten und nach und nach zuzugeben. Salsiccia ist eine optionale Servieridee und nicht Teil der Zutatenliste.",
+      "source_author_note": "Claton, 06.01.2020",
+      "generated_pdf": "downloads/gruenkohlrisotto.pdf",
+      "steps": [
+        {
+          "title": "Grünkohl blanchieren",
+          "body": "600 g frischen Grünkohl waschen, die Blätter von den Stielen schneiden und bei Bedarf kleiner schneiden. In wenig kochendem Salzwasser blanchieren, etwa 10 Minuten weitergaren, abgießen und beiseitestellen."
+        },
+        {
+          "title": "Brühe erhitzen",
+          "body": "800 ml Gemüsebrühe in einem zweiten Topf aufkochen und während des Kochens heiß halten. Die Quelle empfiehlt, sie gut zu salzen."
+        },
+        {
+          "title": "Aromaten und Reis anschwitzen",
+          "body": "50 g Walnusskerne in einer Pfanne ohne Fett goldbraun rösten und beiseitestellen. 3 EL Olivenöl in einem Topf mit dickem Boden erhitzen. 1 Zwiebel glasig dünsten, 3 Knoblauchzehen kurz mitdünsten und 300 g Risotto-Reis zugeben. Den Reis anbraten, bis er heiß ist und beinahe knusprig wirkt, ohne ihn zu bräunen."
+        },
+        {
+          "title": "Wein und Brühe nach und nach zugeben",
+          "body": "150 ml Weißwein angießen und bei mittlerer Hitze unter Rühren einkochen lassen. Heiße Gemüsebrühe schöpflöffelweise zugeben und immer wieder rühren, bis die Flüssigkeit aufgenommen ist, bevor der nächste Schöpfer dazukommt. Dies etwa 30 Minuten fortsetzen, bis der Reis cremig und noch leicht bissfest ist. Nach etwa 20 Minuten 600 g blanchierten Grünkohl unterrühren."
+        },
+        {
+          "title": "Risotto vollenden",
+          "body": "Den Herd ausschalten und die letzte Flüssigkeit einkochen lassen. 2 EL Butter und 100 g Parmesan einrühren, mit Pfeffer und bei Bedarf Salz abschmecken. 50 g geröstete Walnusskerne unterheben. Abdecken und 5–8 Minuten ruhen lassen."
+        },
+        {
+          "title": "Konsistenz prüfen und servieren",
+          "body": "Das Risotto sollte cremig sein und kurz am umgedrehten Löffel haften, bevor es langsam abfällt. Nach Wunsch kann es laut Quelle mit gebratener Salsiccia serviert werden."
+        }
+      ]
     }
   ],
   "products": [],
